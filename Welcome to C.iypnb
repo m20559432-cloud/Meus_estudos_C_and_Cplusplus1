@@ -1,0 +1,6 @@
+#include <stdio.h>
+
+int main(){
+    int a, b;
+    scanf("%i%i", &a,&b);
+    printf("the value of a is %i\n and b = %i",a,b);
