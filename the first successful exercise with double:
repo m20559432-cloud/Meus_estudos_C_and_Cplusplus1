@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main() {
+    int km;
+    double l;
+    scanf("%i %lf", &km, &l);
+    printf("A quantidade gasta por quilômetro é: %.3f km/h\n", km / l);
+    return 0;
+}
