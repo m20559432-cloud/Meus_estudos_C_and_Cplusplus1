@@ -1,0 +1,31 @@
+// Online C compiler (editor)
+// Write and run C online using this editor.
+
+#include <stdio.h>
+
+int main() {
+    int x, y, o;
+    printf("digite o primeiro número inteiro: ");
+    scanf("%i", &x);
+    printf("digite o segundo número inteiro: ");
+    scanf("%i", &y);
+    printf("digite 1 pra soma, 2 para subtração, 3 para multiplicação e 4 para divisão");
+    scanf("%i", &o);
+    if(o == 1) {
+        printf("o resultado é: %i", (x + y));
+    }
+    if(o == 2) {
+        printf("a resultado é: %i", (x - y));
+    }
+    if(o == 3) {
+        printf("o resultado é: %i", (x * y));
+    }
+    if(o == 4){
+        printf("o resultado é: %i", (x / y));
+            if(y == 0) {
+                printf("Não dá pra dividir por 0");
+            }
+        return 0;
+    } else {
+      printf("erro");
+}
