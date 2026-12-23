@@ -1,0 +1,12 @@
+
+#include <iostream>
+
+int main() {
+   int x, c;
+   scanf("%i", &x);
+   c = 1;
+   for (c = 1; c <= 10; c++) {
+     printf("%i x %i = %i", x, c, x * c);
+  }
+  return 0;
+}
